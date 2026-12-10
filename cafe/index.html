@@ -3,135 +3,182 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>كافيه الدار — المعادي</title>
-<meta name="description" content="كافيه الدار في المعادي: قهوة، فطار، وطلب على واتساب. مفتوح كل يوم من ٨ الصبح لـ٢ بعد نص الليل.">
-<meta name="theme-color" content="#faf7f2">
+<title>حَبّة — محمصة وقهوة مختصة في المعادي</title>
+<meta name="description" content="حَبّة محمصة وقهوة مختصة في المعادي، القاهرة. بنّ يتحمّص كل أسبوع على دفعات صغيرة، فطار وحلويات، وطلب على واتساب.">
+<meta name="theme-color" content="#FBF7F1">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-<header class="topbar">
-  <a class="brand" href="#top">كافيه الدار</a>
-  <nav class="nav">
-    <a href="#menu">المنيو</a>
-    <a href="#photos">الصور</a>
-    <a href="#place">المكان</a>
-  </nav>
-  <!-- رقم واتساب وهمي للعرض فقط - بدّله برقم الكافيه الحقيقي -->
-  <a class="nav-cta" href="https://wa.me/201000000000">اطلب على واتساب</a>
+<header class="site-head">
+  <div class="head-inner">
+    <a class="brand" href="#top">
+      <span class="brand-mark">حَبّة</span>
+      <span class="brand-sub">محمصة وقهوة مختصة</span>
+    </a>
+    <nav class="head-nav">
+      <a href="#menu">المنيو</a>
+      <a href="#about">حكايتنا</a>
+      <a href="#place">المكان</a>
+    </nav>
+    <!-- رقم واتساب وهمي للعرض فقط - بدّله برقم المكان الحقيقي -->
+    <a class="btn btn-solid btn-sm" href="https://wa.me/201000000000">اطلب على واتساب</a>
+  </div>
 </header>
 
 <main id="top">
 
   <section class="hero">
-    <img class="hero-img" src="hero.svg" alt="صالة كافيه الدار بطاولات خشب وإضاءة صبح" width="1600" height="1067">
-    <div class="hero-inner">
-      <p class="kicker">المعادي · القاهرة</p>
-      <h1>كافيه الدار</h1>
-      <p class="lead">قهوة على مهل، فطار لحد الضهر، وطاولة تفتح عليها اللابتوب.</p>
+    <div class="hero-copy">
+      <p class="eyebrow">محمصة وقهوة مختصة — المعادي، القاهرة</p>
+      <h1>بنّ يتحمّص كل أسبوع،<br>ويوصل للكوب طازة.</h1>
+      <p class="lede">محمصة صغيرة في المعادي. بنختار البنّ بنفسنا، بنحمّصه على دفعات صغيرة، وبنقدّمه من ٨ الصبح لـ١٢ بالليل.</p>
       <div class="hero-actions">
-        <a class="btn btn-primary" href="https://wa.me/201000000000">اطلب على واتساب</a>
-        <a class="btn btn-ghost" href="#menu">شوف المنيو</a>
+        <a class="btn btn-solid" href="https://wa.me/201000000000">اطلب على واتساب</a>
+        <a class="btn btn-quiet" href="#menu">شوف المنيو</a>
       </div>
-      <p class="hero-hours">مفتوح كل يوم · من ٨ الصبح لـ٢ بعد نص الليل</p>
+    </div>
+    <div class="hero-media">
+      <img src="hero.svg" alt="داخل محمصة حَبّة في المعادي، ضوء الصبح على البار الخشب" width="1500" height="844">
     </div>
   </section>
 
-  <section class="strip" id="photos">
-    <div class="strip-inner">
-      <figure><img src="latte.svg" alt="كوباية لاتيه على طاولة خشب" width="900" height="1124" loading="lazy"></figure>
-      <figure><img src="breakfast.svg" alt="فطار مصري على طاولة: فول وطعمية وبيض وعيش" width="900" height="600" loading="lazy"></figure>
-      <figure><img src="hero.svg" alt="طاولات الكافيه والنافذة الكبيرة" width="900" height="600" loading="lazy"></figure>
+  <section class="strip">
+    <div class="wrap strip-inner">
+      <div class="strip-item">
+        <span class="strip-label">التحميص</span>
+        <span class="strip-value">دفعات ٥ كيلو، كل أسبوع</span>
+      </div>
+      <div class="strip-item">
+        <span class="strip-label">المواعيد</span>
+        <span class="strip-value">من ٨ الصبح لـ١٢ بالليل</span>
+      </div>
+      <div class="strip-item">
+        <span class="strip-label">العنوان</span>
+        <span class="strip-value">شارع ٩، المعادي</span>
+      </div>
     </div>
   </section>
 
-  <section class="section" id="menu">
-    <div class="section-head">
-      <p class="kicker">المنيو</p>
-      <h2>اللي بنعمله كل يوم</h2>
-    </div>
-
-    <div class="menu-grid">
-      <div class="menu-card">
-        <h3>القهوة</h3>
-        <ul class="menu-list">
-          <li><span class="item"><b>إسبريسو دوبل</b><i>بن محمص عندنا، تحميصة وسط</i></span><span class="price">٤٥ ج</span></li>
-          <li><span class="item"><b>قهوة تركي</b><i>على الرملة، سادة أو سكر زيادة</i></span><span class="price">٤٠ ج</span></li>
-          <li><span class="item"><b>لاتيه</b><i>إسبريسو وحليب مبخّر</i></span><span class="price">٦٥ ج</span></li>
-          <li><span class="item"><b>كابتشينو</b><i>حليب أكتر ورغوة تقيلة</i></span><span class="price">٦٠ ج</span></li>
-          <li><span class="item"><b>شاي بالنعناع</b><i>نعناع طازة</i></span><span class="price">٣٠ ج</span></li>
-          <li><span class="item"><b>سحلب</b><i>بالقرفة والمكسرات</i></span><span class="price">٦٠ ج</span></li>
-        </ul>
+  <section id="about" class="section about">
+    <div class="wrap about-grid">
+      <div class="about-copy">
+        <p class="eyebrow">حكايتنا</p>
+        <h2>المحمصة قبل الكاشير.</h2>
+        <p>بدأنا سنة ٢٠١٩ بمحمصة صغيرة وطربيزة واحدة. كل حاجة في المكان ماشية على نفس القاعدة: بنّ طازة، تحميص على دفعات صغيرة، ومش بنقدّم حاجة إحنا مش بنشربها.</p>
+        <p>مش بنحمّص غامق عشان نغطّي على عيوب البنّ، ومش بنزوّد سكر عشان نعدّل الطعم. كل نوع بنقدّمه بتحميصته اللي بتطلّع حلاوته هو.</p>
+        <blockquote>بنوزن كل شوت على ميزان. المزاج مالوش علاقة بالطعم.</blockquote>
+        <p class="signature">— فريق حَبّة</p>
       </div>
-
-      <div class="menu-card">
-        <h3>الفطار</h3>
-        <ul class="menu-list">
-          <li><span class="item"><b>فول بالزيت الحار</b><i>مع طعمية وعيش بلدي</i></span><span class="price">٥٥ ج</span></li>
-          <li><span class="item"><b>شكشوكة</b><i>بيض وطماطم وفلفل، في الطاسة</i></span><span class="price">٧٠ ج</span></li>
-          <li><span class="item"><b>طعمية أربع قطع</b><i>مع طحينة</i></span><span class="price">٤٠ ج</span></li>
-          <li><span class="item"><b>ساندويتش حلومي مشوي</b><i>عيش صاج وطماطم وزعتر</i></span><span class="price">٨٥ ج</span></li>
-          <li><span class="item"><b>توست أفوكادو</b><i>بيض مسلوق وعيش سييد</i></span><span class="price">١٢٠ ج</span></li>
-        </ul>
+      <div class="about-media">
+        <img src="pourover.svg" alt="تحضير قهوة مقطّرة على الـV60" width="1000" height="1250" loading="lazy">
       </div>
-
-      <div class="menu-card">
-        <h3>الحلويات</h3>
-        <ul class="menu-list">
-          <li><span class="item"><b>كيكة شوكولاتة</b><i>قطعة، بتتقدم سخنة</i></span><span class="price">٧٥ ج</span></li>
-          <li><span class="item"><b>تشيز كيك</b><i>بالفراولة</i></span><span class="price">٨٠ ج</span></li>
-          <li><span class="item"><b>كرواسون بالزبدة</b><i>بيتعمل في الصبح</i></span><span class="price">٥٠ ج</span></li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="order-band">
-      <div>
-        <h3>مش لاقي وقت تيجي؟</h3>
-        <p>ابعت طلبك على واتساب، وهنأكدلك وقت الاستلام.</p>
-      </div>
-      <a class="btn btn-primary" href="https://wa.me/201000000000">اطلب على واتساب</a>
     </div>
   </section>
 
-  <section class="section section-alt" id="place">
-    <div class="section-head">
-      <p class="kicker">المكان والمواعيد</p>
-      <h2>تعالى في أي وقت</h2>
+  <section id="menu" class="section menu">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">المنيو</p>
+          <h2>اللي بنقدّمه كل يوم</h2>
+        </div>
+        <p class="head-note">الأسعار بالجنيه المصري. البنّ بيتغيّر كل شهر حسب المحصول.</p>
+      </div>
+
+      <div class="menu-grid">
+        <div class="menu-group">
+          <h3><span class="num">٠١</span> الإسبريسو</h3>
+          <div class="item"><span class="item-name">إسبريسو مزدوج<em>بنّ التحميص الأسبوعي</em></span><span class="leader"></span><span class="price">٤٥</span></div>
+          <div class="item"><span class="item-name">كورتادو</span><span class="leader"></span><span class="price">٥٥</span></div>
+          <div class="item"><span class="item-name">فلات وايت<em>الحجم الصغير اللي بيطلّع أحسن حاجة في البنّ</em></span><span class="leader"></span><span class="price">٦٥</span></div>
+          <div class="item"><span class="item-name">كابوتشينو</span><span class="leader"></span><span class="price">٦٠</span></div>
+          <div class="item"><span class="item-name">لاتيه</span><span class="leader"></span><span class="price">٧٠</span></div>
+          <div class="item"><span class="item-name">V60 مقطّرة<em>٣٠٠ مل، بتتعمل قدامك</em></span><span class="leader"></span><span class="price">٧٥</span></div>
+        </div>
+
+        <div class="menu-group">
+          <h3><span class="num">٠٢</span> على التلج</h3>
+          <div class="item"><span class="item-name">آيس لاتيه</span><span class="leader"></span><span class="price">٧٥</span></div>
+          <div class="item"><span class="item-name">كولد برو<em>تنقيط ١٢ ساعة</em></span><span class="leader"></span><span class="price">٨٠</span></div>
+          <div class="item"><span class="item-name">آيس سبانيش لاتيه</span><span class="leader"></span><span class="price">٨٥</span></div>
+          <div class="item"><span class="item-name">ليمون بالنعناع</span><span class="leader"></span><span class="price">٤٥</span></div>
+          <div class="item"><span class="item-name">ماتشا مثلجة</span><span class="leader"></span><span class="price">٨٥</span></div>
+        </div>
+
+        <div class="menu-group">
+          <h3><span class="num">٠٣</span> الفطار</h3>
+          <div class="item"><span class="item-name">فطار حَبّة<em>بيض، فول، جبنة، عيش بلدي، سلطة</em></span><span class="leader"></span><span class="price">١٤٠</span></div>
+          <div class="item"><span class="item-name">شكشوكة<em>بتتقدّم في الطاسة</em></span><span class="leader"></span><span class="price">٩٥</span></div>
+          <div class="item"><span class="item-name">توست أفوكادو<em>على عيش ساوردو</em></span><span class="leader"></span><span class="price">١١٠</span></div>
+          <div class="item"><span class="item-name">بان كيك<em>بالعسل والزبدة</em></span><span class="leader"></span><span class="price">٩٠</span></div>
+        </div>
+
+        <div class="menu-group">
+          <h3><span class="num">٠٤</span> الحلويات</h3>
+          <div class="item"><span class="item-name">كرواسون بالزبدة</span><span class="leader"></span><span class="price">٦٥</span></div>
+          <div class="item"><span class="item-name">كوكيز شوكولاتة</span><span class="leader"></span><span class="price">٥٠</span></div>
+          <div class="item"><span class="item-name">براوني</span><span class="leader"></span><span class="price">٧٠</span></div>
+          <div class="item"><span class="item-name">تشيز كيك</span><span class="leader"></span><span class="price">٨٠</span></div>
+        </div>
+      </div>
     </div>
+  </section>
 
-    <div class="place-grid">
-      <dl class="info">
-        <div><dt>المواعيد</dt><dd>كل يوم، من ٨ الصبح لـ٢ بعد نص الليل</dd></div>
-        <div><dt>المطبخ</dt><dd>بيقفل ١٢ بالليل</dd></div>
-        <div><dt>العنوان</dt><dd>١٢ شارع ٩، المعادي، القاهرة</dd></div>
-        <div><dt>التليفون</dt><dd><a href="tel:+201000000000">٠١٠٠٠٠٠٠٠٠</a></dd></div>
-        <div><dt>واي فاي</dt><dd>موجود، والباسورد على الكاشير</dd></div>
-        <div><dt>الدفع</dt><dd>كاش أو فيزا</dd></div>
-      </dl>
+  <section id="gallery" class="section gallery">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">من جوّه</p>
+          <h2>المكان زي ما هو</h2>
+        </div>
+      </div>
+      <div class="gallery-grid">
+        <figure class="g1"><img src="latte.svg" alt="فلات وايت برسمة لاتيه آرت في كوب سيراميك" width="1000" height="1000" loading="lazy"></figure>
+        <figure class="g2"><img src="breakfast.svg" alt="شكشوكة في طاسة مع عيش ساوردو" width="950" height="1187" loading="lazy"></figure>
+        <figure class="g3"><img src="beans.svg" alt="بنّ محمّص طازة في برطمان زجاج" width="1000" height="1000" loading="lazy"></figure>
+        <figure class="g4"><img src="pastry.svg" alt="كرواسون بالزبدة على طبق سيراميك" width="1000" height="1000" loading="lazy"></figure>
+      </div>
+    </div>
+  </section>
 
-      <div class="map">
-        <iframe
-          title="موقع كافيه الدار على الخريطة"
-          src="https://maps.google.com/maps?q=30.0459,31.2622&z=15&hl=ar&output=embed"
-          loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-        <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=30.0459,31.2622">افتح المكان على خرائط جوجل</a>
+  <section id="place" class="section place">
+    <div class="wrap place-grid">
+      <div class="place-copy">
+        <p class="eyebrow">المكان والمواعيد</p>
+        <h2>تعالى في أي وقت.</h2>
+        <dl class="facts">
+          <div><dt>المواعيد</dt><dd>كل يوم، من ٨ الصبح لـ١٢ بالليل</dd></div>
+          <div><dt>العنوان</dt><dd>شارع ٩، المعادي، القاهرة</dd></div>
+          <div><dt>الطلب</dt><dd>واتساب، والتوصيل داخل المعادي في ٢٥ دقيقة</dd></div>
+          <div><dt>الدفع</dt><dd>كاش أو فيزا</dd></div>
+        </dl>
+        <div class="place-actions">
+          <a class="btn btn-solid" href="https://wa.me/201000000000">اطلب على واتساب</a>
+          <a class="btn btn-quiet" href="https://www.google.com/maps/search/?api=1&amp;query=30.0459,31.2622">افتح على خرائط جوجل</a>
+        </div>
+      </div>
+      <div class="map-frame">
+        <iframe title="موقع حَبّة على الخريطة" src="https://maps.google.com/maps?q=30.0459,31.2622&amp;z=15&amp;hl=ar&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
       </div>
     </div>
   </section>
 
 </main>
 
-<footer>
-  <p class="foot-note">الصفحة دي نموذج تصميم — الاسم والعنوان والأسعار والصور للتوضيح. التصميم من عبدالرحمن.</p>
+<footer class="site-foot">
+  <div class="wrap foot-inner">
+    <span class="foot-brand">حَبّة</span>
+    <p class="foot-note">نموذج تصميم — الاسم والعنوان والأسعار والصور للتوضيح. التصميم من عبدالرحمن.</p>
+  </div>
 </footer>
 
 <div class="mobile-bar">
-  <a class="btn btn-primary" href="https://wa.me/201000000000">اطلب على واتساب</a>
-  <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&query=30.0459,31.2622">الموقع</a>
+  <a class="btn btn-solid" href="https://wa.me/201000000000">اطلب على واتساب</a>
+  <a class="btn btn-quiet" href="https://www.google.com/maps/search/?api=1&amp;query=30.0459,31.2622">الموقع</a>
 </div>
 
 </body>
